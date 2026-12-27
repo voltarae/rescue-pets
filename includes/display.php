@@ -86,7 +86,8 @@ function rpets_card( $post, $heading = 'h3' ) {
 		</a>
 		<div class="rpets-card__body">
 			<<?php echo esc_html( $tag ); ?> class="rpets-card__name"><a href="<?php echo esc_url( $link ); ?>"><?php echo esc_html( $name ); ?><?php if ( 'available' !== $d['status'] ) : ?><span class="rpets-sr">, <?php echo esc_html( rpets_status_label( $d['status'] ) ); ?></span><?php endif; ?></a></<?php echo esc_html( $tag ); ?>>
-			<?php if ( $d['tagline'] ) : ?><p class="rpets-card__tagline"><?php echo esc_html( $d['tagline'] ); ?></p><?php endif; ?>
+			<?php $intro = $d['tagline'] ? $d['tagline'] : wp_trim_words( wp_strip_all_tags( strip_shortcodes( has_excerpt( $post ) ? $post->post_excerpt : $post->post_content ) ), 16, '…' ); ?>
+			<?php if ( $intro ) : ?><p class="rpets-card__tagline"><?php echo esc_html( $intro ); ?></p><?php endif; ?>
 			<?php if ( $facts ) : ?>
 				<ul class="rpets-chips"><?php foreach ( $facts as $f ) : ?><li><?php echo esc_html( $f ); ?></li><?php endforeach; ?></ul>
 			<?php endif; ?>
