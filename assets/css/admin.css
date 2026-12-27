@@ -1,0 +1,15 @@
+.rpets-tip { background: #f0f6fc; border-left: 4px solid #2271b1; padding: 8px 12px; margin: 0 0 14px; }
+.rpets-admin-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px 20px; }
+.rpets-admin-grid label { display: block; font-weight: 600; margin-bottom: 4px; }
+.rpets-admin-grid input[type=text], .rpets-admin-grid select { width: 100%; }
+.rpets-admin-grid .rpets-wide { grid-column: 1 / -1; }
+.rpets-admin-checks { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 10px 0; border-top: 1px solid #e2e2e2; border-bottom: 1px solid #e2e2e2; }
+.rpets-admin-checks legend { font-weight: 600; }
+.rpets-admin-checks label { font-weight: 400; display: inline; }
+.rpets-admin-thumb { width: 60px; height: 60px; object-fit: contain; background: #f1f1f1; border-radius: 10px; display: inline-block; }
+.rpets-pill { display: inline-block; padding: 2px 10px; border-radius: 99px; color: #fff; background: #1d7a4b; }
+.rpets-pill.is-pending { background: #9a5b00; } .rpets-pill.is-soon { background: #5b4b8a; } .rpets-pill.is-adopted { background: #4a4f55; }
+.rpets-data th { width: 34%; } .rpets-data code { font-size: 12px; }
+.rpets-sync-panel { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin: 16px 0; }
+.rpets-sync-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 4px 16px 14px; }
+.rpets-migrate { padding: 4px 16px 14px; }
